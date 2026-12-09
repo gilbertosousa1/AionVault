@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone vetorial simples do cofre; evita depender de assets binários. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#111111"
+        android:pathData="M24,2C17,2 12,7 12,14V20C9,20 7,22 7,25V40C7,43 9,45 12,45H36C39,45 41,43 41,40V25C41,22 39,20 36,20V14C36,7 31,2 24,2ZM24,6C28,6 32,10 32,14V20H16V14C16,10 20,6 24,6ZM24,27C26,27 28,29 28,31C28,33 26,35 24,35C22,35 20,33 20,31C20,29 22,27 24,27Z" />
+</vector>
